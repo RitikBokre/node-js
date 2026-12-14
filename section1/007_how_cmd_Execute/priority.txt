@@ -1,0 +1,7 @@
+Order	Checks	Example
+1	Alias	alias ll='ls -alF'
+2	Function	mkcd() { mkdir -p "$1" && cd "$1"; }
+3	Builtin	cd, echo, export
+4	Hash	Folders where bash already found this command before
+5	PATH	Each folder in $PATH, left to right; the first match wins
+Nothing found		bash: nosuchcmd: command not found (exit code 127) 
