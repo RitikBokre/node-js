@@ -11,7 +11,7 @@
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "program": "${workspaceFolder}\\004_what_is_thread\\app.js"
+            "program": "${workspaceFolder}\\section2\\001_node_file\\index.js"
         }
     ]
 }
