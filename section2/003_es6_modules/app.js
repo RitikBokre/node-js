@@ -1,5 +1,4 @@
-import a, { num } from "./math.js";
+import a, { num as gp } from "./math.js";
 
-var x = 5;
-console.log(num);
-// console.log(import.meta)
+console.log("loogged here: ", gp, a);
+console.log(import.meta)
