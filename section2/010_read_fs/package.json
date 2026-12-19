@@ -1,3 +1,21 @@
 {
-  "type": "module"
+  "name": "read-file-ritik",
+  "version": "1.0.0",
+  "description": "CLI that counts the words in a text file",
+  "type": "module",
+  "bin": {
+    "read-file-ritik": "app.js"
+  },
+  "files": [
+    "app.js"
+  ],
+  "engines": {
+    "node": ">=14.8"
+  },
+  "keywords": [
+    "cli",
+    "word-count",
+    "file"
+  ],
+  "license": "ISC"
 }

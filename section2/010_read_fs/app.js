@@ -1,9 +1,23 @@
+#!/usr/bin/env node
 import fs from "node:fs/promises";
 
 const filePath = process.argv[2];
 let searchWord = process.argv[3];
 searchWord = searchWord?.toLowerCase();
-const a = await fs.readFile(filePath, "utf-8");
+
+if (!filePath) {
+  console.error("Usage: read-file-ritik <file> [word]");
+  process.exit(1);
+}
+
+let a;
+try {
+  a = await fs.readFile(filePath, "utf-8");
+} catch (err) {
+  console.error(`Could not read "${filePath}": ${err.message}`);
+  process.exit(1);
+}
+
 const words = a.split(/\W/).filter((w) => w).map(item => item.toLowerCase());
 
 if (searchWord) {
